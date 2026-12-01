@@ -1,4 +1,4 @@
-//Davi Lohan de Souza Gabriel, GU3078876; Kauê Oliveira Fontes, GU30
+//Davi Lohan de Souza Gabriel, GU3078876; Kauê Oliveira Fontes, GU3079473
 # include <stdio.h>
 # include <stdlib.h>
 # include <string.h>
