@@ -39,26 +39,3 @@ int editaContato(LISTA *li, int id, CLIENTE novo);
 int salvaLista(LISTA *li, char *arquivo);
 
 int carregaLista(LISTA *li, char *arquivo);
-
- x = tamanhoLista(li);
-    printf("O tamanho da lista é: %d", x);
-
-   if(listaVazia(li)){
-    printf("\nLista esta vazia");
-   } else {
-    printf("\nLista nao esta vazia");
-   }
-
-   x = insereOrdenado(li, al13);
-   if(x){
-    printf("\nliente %d inserido ordenadamenre com sucesso");
-   } else{
-    printf("\nNao foi possivel inserir de forma ordenada");
-   }
-
-   x = removeOrdenado(Lista *li, int mat);
-   if(x){
-    printf("\ncliente removido com sucesso", x);
-   } else{
-    printf("\nnao foi possivel remover o cliente");
-   }
