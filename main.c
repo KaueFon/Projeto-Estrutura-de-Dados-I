@@ -1,9 +1,100 @@
+//Davi Lohan de Souza Gabriel, GU3078876; Kauê Oliveira Fontes, GU30
 # include <stdio.h>
 # include <stdlib.h>
 # include <string.h>
 # include "listaContatos.h"
 #define ARQUIVO "contatos.bin"
+/*CLIENTE c;                              // variável auxiliar, reaproveitada em cada contato
 
+c.ID = 30;
+strcpy(c.nome, "Jose Silva");
+strcpy(c.empresa, "Alfa Tech");
+strcpy(c.departamento, "Vendas");
+strcpy(c.telefone, "2400-1030");
+strcpy(c.celular, "91000-1030");
+strcpy(c.email, "jose.silva@alfa.com");
+insereOrdenado(li, c);// li é a lista criada com criaLista()
+
+c.ID = 10;
+strcpy(c.nome, "Maria Souza");
+strcpy(c.empresa, "Beta Foods");
+strcpy(c.departamento, "Compras");
+strcpy(c.telefone, "2400-1010");
+strcpy(c.celular, "91000-1010");
+strcpy(c.email, "maria.souza@beta.com");
+insereOrdenado(li, c);
+
+c.ID = 50;
+strcpy(c.nome, "Carlos Pereira");
+strcpy(c.empresa, "Gama Log");
+strcpy(c.departamento, "Logistica");
+strcpy(c.telefone, "2400-1050");
+strcpy(c.celular, "91000-1050");
+strcpy(c.email, "carlos.p@gama.com");
+insereOrdenado(li, c);
+
+c.ID = 20;
+strcpy(c.nome, "Jose Almeida");
+strcpy(c.empresa, "Delta Bank");
+strcpy(c.departamento, "Financeiro");
+strcpy(c.telefone, "2400-1020");
+strcpy(c.celular, "91000-1020");
+strcpy(c.email, "jose.almeida@delta.com");
+insereOrdenado(li, c);
+
+c.ID = 40;
+strcpy(c.nome, "MARIA OLIVEIRA");
+strcpy(c.empresa, "Alfa Tech");
+strcpy(c.departamento, "Marketing");
+strcpy(c.telefone, "2400-1040");
+strcpy(c.celular, "91000-1040");
+strcpy(c.email, "maria.o@alfa.com");
+insereOrdenado(li, c);
+
+c.ID = 5;
+strcpy(c.nome, "Ana Costa");
+strcpy(c.empresa, "Omega SA");
+strcpy(c.departamento, "RH");
+strcpy(c.telefone, "2400-1005");
+strcpy(c.celular, "91000-1005");
+strcpy(c.email, "ana.costa@omega.com");
+insereOrdenado(li, c);
+
+c.ID = 60;
+strcpy(c.nome, "Paulo Santos");
+strcpy(c.empresa, "Beta Foods");
+strcpy(c.departamento, "TI");
+strcpy(c.telefone, "2400-1060");
+strcpy(c.celular, "91000-1060");
+strcpy(c.email, "paulo.s@beta.com");
+insereOrdenado(li, c);
+
+c.ID = 15;
+strcpy(c.nome, "Fernanda Lima");
+strcpy(c.empresa, "Sigma Ltda");
+strcpy(c.departamento, "Juridico");
+strcpy(c.telefone, "2400-1015");
+strcpy(c.celular, "91000-1015");
+strcpy(c.email, "fernanda.l@sigma.com");
+insereOrdenado(li, c);
+
+c.ID = 25;
+strcpy(c.nome, "Ricardo Gomes");
+strcpy(c.empresa, "Gama Log");
+strcpy(c.departamento, "Operacoes");
+strcpy(c.telefone, "2400-1025");
+strcpy(c.celular, "91000-1025");
+strcpy(c.email, "ricardo.g@gama.com");
+insereOrdenado(li, c);
+
+c.ID = 1;
+strcpy(c.nome, "Patricia Rocha");
+strcpy(c.empresa, "Delta Bank");
+strcpy(c.departamento, "Atendimento");
+strcpy(c.telefone, "2400-1001");
+strcpy(c.celular, "91000-1001");
+strcpy(c.email, "patricia.r@delta.com");
+insereOrdenado(li, c);*/
 void menu(){
     printf("-----Agenda de contatos ACME-----\n");
     printf("1 - Inserir um novo contato\n");
